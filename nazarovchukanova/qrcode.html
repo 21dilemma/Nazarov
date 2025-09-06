@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Список смартфонов с графиком</title>
+
+    <style>
+
+        /* Ваши стили */
+
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.qrcode/1.0/jquery.qrcode.min.js"></script>
+
+</head>
+
+<body>
+
+    <h2 style="text-align: left;">DilemmaStore</h2>
+
+    <nav>
+
+        <button onclick="location.href='login.html'">Войти</button>
+
+        <button onclick="location.href='register.html'">Зарегистрироваться</button>
+
+    </nav>
+
+    <h2 style="text-align: center;">Список смартфонов и их цены</h2>
+
+    <table>
+
+        <!-- Ваши данные таблицы -->
+
+    </table>
+
+    <canvas id="myChart"></canvas>
+
+    <script>
+
+        // Ваш код для графика
+
+    </script>
+
+    <div id="qrcode" style="text-align: center; margin: 20px;"></div>
+
+    <script>
+
+        $(document).ready(function() {
+
+            $('#qrcode').qrcode({
+
+                text: window.location.href // или укажите ваш URL
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
